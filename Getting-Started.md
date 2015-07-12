@@ -1,6 +1,7 @@
 #Red/Green Spec driven development
 
 The idea behind Specification driven development (or Behaviour Driven Development, BDD) is that you:
+
 1. write a test spec for a feature before you write the code in your app, 
 1. run the spec and it will, of course fail (the "red" state),
 1. add the code to your app so that it should work,
